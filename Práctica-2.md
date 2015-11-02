@@ -10,9 +10,6 @@ Especificar, diseñar e implementar en Java los métodos de la clase DoubleLinke
 Los QUÉ (abstractos ADT/TAD). Definen como van a ser pero no cómo se implementan, de hecho, no los implementamos.
 Los CÓMO. Son las implementaciones.
 
-Cita del profesor
-> En PMOO os dijeron que si no teníamos una MAE, era un TAD. Y ahora definimos las interfaces.
-
 ## Recursos
 Pongo a disposición de los enlaces en orden de prioridades.
 * [Enunciado](https://mega.nz/#!EZlG2ahB!slMPKa3wbe-upFLeAB0GhJtRUS-1l3jXcEUcnjOfda0)
