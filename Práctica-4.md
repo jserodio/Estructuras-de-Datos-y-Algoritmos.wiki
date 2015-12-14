@@ -47,6 +47,3 @@ El cálculo de esta medida es inviable si se quieren calcular todos los pares (s
       g1=calcGrado(n Pruebas)
       npruebas = npruebas*2
     }
-
-### Método centradlidad(Actor a)
-    bloque
