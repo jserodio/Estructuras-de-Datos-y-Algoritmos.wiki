@@ -47,3 +47,5 @@ El cálculo de esta medida es inviable si se quieren calcular todos los pares (s
       g1=calcGrado(n Pruebas)
       npruebas = npruebas*2
     }
+
+[practica 4](https://egela1516.ehu.eus/pluginfile.php/167406/mod_resource/content/4/enunciado-fase4.pdf)
