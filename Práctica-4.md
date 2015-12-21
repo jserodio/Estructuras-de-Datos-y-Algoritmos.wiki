@@ -60,8 +60,12 @@ El cálculo de esta medida es inviable si se quieren calcular todos los pares (s
 ## Opción c. O(n.log m+n)
     Ordenar la lista
     Coger los n primeros
-## Opción d. 
+## Opción d. O(m.log n)
     res = ArbolBinarioBusqueda(treeMap)
     Para cada actor
-    Si ranking(actor)>min(res)
+        Si ranking(actor)>min(res) //logarítmico
+            borrarMin() //logarítmico
+            añadir(actor) //logarítmico
+Donde m = nº de actores. n = mejores.
+         
 [practica 4](https://egela1516.ehu.eus/pluginfile.php/167406/mod_resource/content/4/enunciado-fase4.pdf)
