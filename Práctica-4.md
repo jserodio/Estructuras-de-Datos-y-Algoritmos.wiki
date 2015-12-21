@@ -48,4 +48,20 @@ El cálculo de esta medida es inviable si se quieren calcular todos los pares (s
       npruebas = npruebas*2
     }
 
+### Obtener n mejores
+## Opción a. O(n.m)
+    for i 1..n
+        buscar el mejor
+        borrarlo
+## Opción b. O(n.m)
+    Actor[] res -> n elementos
+    para cada actor de la lista 
+        insertar en "res" ordenadamente
+## Opción c. O(n.log m+n)
+    Ordenar la lista
+    Coger los n primeros
+## Opción d. 
+    res = ArbolBinarioBusqueda(treeMap)
+    Para cada actor
+    Si ranking(actor)>min(res)
 [practica 4](https://egela1516.ehu.eus/pluginfile.php/167406/mod_resource/content/4/enunciado-fase4.pdf)
