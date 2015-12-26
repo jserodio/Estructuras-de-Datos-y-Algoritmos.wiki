@@ -15,11 +15,10 @@ El resultado es un valor que dará el número medio correspondiente a la distanc
 
 // Post: El resultado es una medida de la centralidad de un actor, entendiéndola como intermediación o betweenness (<http://es.wikipedia.org/wiki/Centralidad#Intermediacion>, o <http://en.wikipedia.org/wiki/Centrality#Betweenness_centrality>).  
 Esta medida se calcula como: 
-
-	The betweenness of a vertex v in a graph G := (V, E) with V vertices is computed as follows:
-	For each pair of vertices (s,t), compute the shortest paths between them.
-	For each pair of vertices (s,t), determine the fraction of shortest paths that pass through the vertex in question (here, vertex v).
-	Sum this fraction over all pairs of vertices (s,t).
+Dado un Grafo **G=(V,E)** donde _V es su conjunto de vértices_, y _E es su conjunto de aristas_.
+Para _cada nodo v € V_.
+Grado de Centralidad de un nodo v:
+GDC(v) = Sumatorio de cada posición (cada valor coge 1 o 0 dependiendo de si existe o si no existe respectivamente)
 
 El cálculo de esta medida es inviable si se quieren calcular todos los pares (s, t) en un grafo con cientos de miles de vértices (nodos) y, por ello, se deberá realizar una estimación con un número suficientemente grande de pares. De igual manera, si queremos calcular la medida para todos los vértices del grafo, tenemos dos posibilidades: 
 
